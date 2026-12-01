@@ -1,5 +1,5 @@
 // Standalone GameState driver.
-// Build: g++ -std=c++17 -Wall -Wextra -g -fsanitize=address tests/test_gamestate.cpp src/GameState.cpp tests/support/TestMonsterPlayer.cpp -o test_gamestate
+// Build: g++ -std=c++17 -Wall -Wextra -g -fsanitize=address tests/test_gamestate.cpp src/GameState.cpp src/Monster.cpp src/Player.cpp -o test_gamestate
 #include "../src/GameState.h"
 #include <iostream>
 #include <string>
