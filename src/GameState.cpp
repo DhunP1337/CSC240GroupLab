@@ -25,6 +25,10 @@ Monster* GameState::getActivePlayerMonster() const { return activeMonster(false)
 
 Monster* GameState::getActiveComputerMonster() const { return activeMonster(true); }
 
+int GameState::getActiveSlot(bool isComputer) const {
+    return activeSlot[isComputer ? COMPUTER_SIDE : PLAYER_SIDE];
+}
+
 void GameState::setActiveMonster(bool isComputer, int slot) {
     Player* owner = side(isComputer);
     if (slot < 0 || slot >= owner->getMonsterCount() || owner->getMonster(slot)->isKO())
