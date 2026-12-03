@@ -23,6 +23,9 @@ class GameState {
     // Post: Function value = player's active monster, or nullptr while it is KO'd.
     Monster* getActiveComputerMonster() const;
     // Post: Function value = computer's active monster, or nullptr while it is KO'd.
+    int getActiveSlot(bool isComputer) const;
+    // Post: Function value = that side's active slot, even while its monster is KO'd.
+    //       Used by MoveStack to save and restore the battle for undo/redo.
     void setActiveMonster(bool isComputer, int slot);
     // Pre:  0 <= slot < that side's monster count, and that monster is not KO'd.
     // Post: That monster is active. If the precondition fails, nothing changes.
