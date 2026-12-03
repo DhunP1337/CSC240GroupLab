@@ -17,7 +17,13 @@ Maintained by Adrian. `TODO(group)` marks facts only the group can fill in.
 | 2026-11-29 | TurnHeap, the Creative Final Feature, test driver passing | Adrian | PR #4 |
 | 2026-11-29 | GameState PR, test driver passing | Adrian | PR #5 |
 | TODO | Monster/Player/MoveStack implemented | Dhun | |
-| TODO | AIDecisionTree and `main.cpp` | Kazim | |
+| 2026-30-29 | AIDecisionTree and `main.cpp` | Kazim | PR #6 |
+| 2026-30-29 | Implement Monster and Player | Kazim and Dhun | PR #7 |
+| 2026-30-29 | Add MoveStack and MoveHistory undo/redo | Frimmy and Dhun | PR #8 |
+| 2026-30-29 | Adjustments to Main, AIDecisionTree, Monster, Move | Kazim | PR #9 |
+| 2026-30-29 | Final Team Code Review | Dhun, Frimmy, Kazim |
+
+
 | TODO | Week 15 integrate & test meeting | All | |
 
 ## Changes from the proposal
