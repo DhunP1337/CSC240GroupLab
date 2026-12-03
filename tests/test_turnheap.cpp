@@ -1,5 +1,5 @@
 // Standalone TurnHeap driver.
-// Build: g++ -std=c++17 -Wall -Wextra -g -fsanitize=address tests/test_turnheap.cpp src/TurnHeap.cpp tests/support/TestMonsterPlayer.cpp -o test_turnheap
+// Build: g++ -std=c++17 -Wall -Wextra -g -fsanitize=address tests/test_turnheap.cpp src/TurnHeap.cpp src/Monster.cpp src/Player.cpp -o test_turnheap
 #include "../src/TurnHeap.h"
 #include <iostream>
 #include <string>
