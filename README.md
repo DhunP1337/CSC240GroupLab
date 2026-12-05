@@ -3,6 +3,7 @@
 A turn-based monster battle game in C++17, played in the terminal against the computer. Each side has three monsters. Win by knocking out (KO) every monster on the computer's team.
 
 **Repository:** https://github.com/KokaKolaBeans/CSC240GroupLab
+
 **Team:** Adrian Frimpong, Kazim Zaidi, Dhun Patel
 
 ## Build and run
