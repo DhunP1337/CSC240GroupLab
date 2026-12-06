@@ -66,7 +66,7 @@ Source: [answers.md](answers.md) (Adrian, 2026-11-07).
 - **Phase 0 Setup & Proposal:** proposal draft ready pending Kazim's agreement + submit; setup checklist open. Drafts: `GroupLab_Proposal.md` (4 open questions for Kazim), `GroupLab_Kickoff.md` (for iMessage)
 - Phase 1 Build & Group Log: Week 12 entry drafted for Adrian
 - Phase 2 Group AI Transcript: not started
-- Phase 3 CFF: not started
+- Phase 3 CFF: TurnHeap implemented and rebuilt each round in `Main.cpp`; Feature Documentation drafted (`GroupLab_FeatureDocumentation.md`), PDF export pending
 - Phase 4 Final package: not started
 - Phase 5 Defense prep: not started
 

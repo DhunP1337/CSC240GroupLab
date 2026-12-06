@@ -57,7 +57,7 @@ Each test prints a pass/fail line for every check and a summary at the end.
 
 ## Creative Final Feature
 
-Speed-based turn order: each round, the acting monsters go into a max-heap (`TurnHeap`) keyed on speed, so the faster monster attacks first.
+Speed-based turn order: each round, `TurnHeap` (a max-heap keyed on speed) is rebuilt from every monster that isn't knocked out, and the faster of that round's attackers moves first. Ties go to the player.
 
 ## Known limitations
 

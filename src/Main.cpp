@@ -365,17 +365,17 @@ int main()
                       << "! [AI Score: " << cpuAction.score << "]\n";
         }
 
-        // Attacks resolve in TurnHeap speed order
-        turnOrder.clear();
-        if (!playerSwitches)
-            turnOrder.insert(state.getActivePlayerMonster(), false);
-        if (!cpuAction.isSwitch)
-            turnOrder.insert(state.getActiveComputerMonster(), true);
+        // Heap holds every live monster; only this round's attackers (captured before a mid-round KO) act.
+        Monster *playerAttacker = playerSwitches ? nullptr : state.getActivePlayerMonster();
+        Monster *cpuAttacker = cpuAction.isSwitch ? nullptr : state.getActiveComputerMonster();
+        turnOrder.rebuild(human, cpu);
 
         while (!turnOrder.isEmpty() && !state.isOver())
         {
             TurnEntry next = turnOrder.extractMax();
             if (next.monster->isKO())
+                continue;
+            if (next.monster != (next.isComputer ? cpuAttacker : playerAttacker))
                 continue;
 
             if (!next.isComputer)
